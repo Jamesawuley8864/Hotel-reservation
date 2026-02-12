@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hotel Reservation System - Mindset Tech</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hotel Reservation System</h1>
+    <p class="subtitle">Mindset Tech — Simple booking system</p>
+  </header>
+
+  <main class="container">
+    <!-- Search / Filter -->
+    <section class="search-card">
+      <h2>Search rooms</h2>
+      <div class="row">
+        <label>
+          Check-in
+          <input id="checkIn" type="date" />
+        </label>
+        <label>
+          Check-out
+          <input id="checkOut" type="date" />
+        </label>
+        <label>
+          Guests
+          <select id="guests">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+        <button id="searchBtn" class="btn">Search</button>
+      </div>
+      <p id="searchMsg" class="info"></p>
+    </section>
+
+    <!-- Rooms List -->
+    <section>
+      <h2>Available Rooms</h2>
+      <div id="roomsList" class="grid"></div>
+    </section>
+
+    <!-- Booking Modal (simple inline form area) -->
+    <section id="bookingSection" class="booking-card hidden">
+      <h2>Book Room</h2>
+      <div id="selectedRoomInfo"></div>
+      <form id="bookingForm">
+        <label>
+          Full name
+          <input type="text" id="fullName" required />
+        </label>
+        <label>
+          Email
+          <input type="email" id="email" required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" id="phone" />
+        </label>
+
+        <div class="row">
+          <label>Check-in<input id="bCheckIn" type="date" required /></label>
+          <label>Check-out<input id="bCheckOut" type="date" required /></label>
+        </div>
+
+        <div class="row small">
+          <label>Guests
+            <select id="bGuests">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </label>
+
+          <label>Promo code
+            <input id="promo" placeholder="(optional)" />
+          </label>
+        </div>
+
+        <p id="priceSummary" class="info"></p>
+
+        <div class="row">
+          <button type="button" id="backBtn" class="btn alt">Back</button>
+          <button type="submit" class="btn">Proceed to Pay</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Confirmation -->
+    <section id="confirmSection" class="hidden">
+      <h2>Booking Confirmed</h2>
+      <div id="confirmMsg"></div>
+      <button id="newBooking" class="btn">Make Another Booking</button>
+    </section>
+
+  </main>
+<footer>
+  <div class="footer-content">
+    <h3>Mindset Hotel</h3>
+    <p>Experience luxury and comfort around the world.</p>
+    <ul class="socials">
+      <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+      <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+      <li><a href="#"><i class="fa fa-instagram"></i></a></li>
+      <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Mindset Hotel | Designed by James Awuley</p>
+  </div>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
